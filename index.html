@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hollow Moon - mine the moon, hold off the sky</title>
+<meta name="description" content="Hollow Moon is a pixel-art mining and survival game for iPhone. Run a drilling outpost, dive into alien swarms, and shoot down meteor storms.">
+<link rel="canonical" href="https://hollowmoon.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hollow Moon">
+<meta property="og:description" content="Run a drilling outpost, dive into alien swarms, and shoot down meteor storms. Coming soon to iPhone.">
+<meta property="og:url" content="https://hollowmoon.io/">
+<meta property="og:image" content="https://hollowmoon.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#161320">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/hm-title.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Hollow Moon home"><img class="px" src="/assets/sprites/logo.png" width="160" height="48" alt="Hollow Moon"></a>
+    <nav aria-label="Main">
+      <a class="opt" href="#dive">The dive</a>
+      <a class="opt" href="#storm">The storm</a>
+      <a class="opt" href="#worlds">Worlds</a>
+      <a href="/support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <img class="rock px" style="--w:32; --t:11s; left:78%" src="/assets/sprites/meteor_large.png" width="32" height="32" alt="">
+    <img class="rock px" style="--w:16; --t:7s; --d:-3s; left:52%" src="/assets/sprites/meteor_small.png" width="16" height="16" alt="">
+    <img class="rock px" style="--w:24; --t:9s; --d:-6s; left:104%" src="/assets/sprites/meteor_medium.png" width="24" height="24" alt="">
+    <div class="wrap">
+      <div>
+        <h1><span>Drill the moon</span><span>Hold the sky</span></h1>
+        <p class="lead">A pixel-art mining game where the drill never stops, the aliens keep coming, and the meteors are on a schedule.</p>
+        <div class="cta">
+          <a class="btn" href="#dive">See how it plays</a>
+          <span class="soon">Coming soon to iPhone</span>
+        </div>
+      </div>
+      <div class="phone"><img src="/assets/shots/outpost.png" width="540" height="960" alt="The outpost screen: a drilling rig over layers of ore, with upgrade buttons below"></div>
+    </div>
+    <div class="kit" aria-hidden="true">
+      <img class="px" style="--w:24" src="/assets/sprites/gun.png" width="24" height="32" alt="">
+      <img class="px" style="--w:32" src="/assets/sprites/silo.png" width="32" height="32" alt="">
+      <img class="px" style="--w:24" src="/assets/sprites/rail.png" width="24" height="32" alt="">
+      <img class="px" style="--w:32" src="/assets/sprites/supply.png" width="32" height="32" alt="">
+      <img class="px" style="--w:24" src="/assets/sprites/dome.png" width="24" height="32" alt="">
+    </div>
+    <div class="surface" aria-hidden="true"></div>
+  </section>
+
+  <section id="dive">
+    <div class="wrap split">
+      <div class="phone"><img src="/assets/shots/levelup.png" width="540" height="960" loading="lazy" alt="A level-up screen offering three ship systems to choose from"></div>
+      <div>
+        <h2>Six minutes in the dark</h2>
+        <p class="lead">Each layer of ore has something living in it. Fly a dive, survive six minutes, and the drill goes deeper.</p>
+        <p>Every level you pick one of three systems for your ship. There are 47 of them and only six slots, so no two dives build the same way.</p>
+        <ul class="fleet" aria-label="Ships">
+          <li><img class="px" style="--w:32" src="/assets/sprites/kestrel.png" width="32" height="32" alt="">Kestrel</li>
+          <li><img class="px" style="--w:32" src="/assets/sprites/mule.png" width="32" height="32" alt="">Mule</li>
+          <li><img class="px" style="--w:32" src="/assets/sprites/wasp.png" width="32" height="32" alt="">Wasp</li>
+          <li><img class="px" style="--w:32" src="/assets/sprites/lance.png" width="32" height="32" alt="">Lance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band swarm">
+    <div class="wrap">
+      <h2>They get bigger</h2>
+      <p>Mites come first, in numbers. Hold out to the end of a dive and you meet the queen.</p>
+      <ul class="lineup" aria-label="Aliens">
+        <li><img class="px" style="--w:16" src="/assets/sprites/mite.png" width="16" height="16" alt="">Mite</li>
+        <li><img class="px" style="--w:24" src="/assets/sprites/charger.png" width="24" height="24" alt="">Charger</li>
+        <li><img class="px" style="--w:24" src="/assets/sprites/spitter.png" width="24" height="24" alt="">Spitter</li>
+        <li><img class="px" style="--w:24" src="/assets/sprites/brood.png" width="24" height="24" alt="">Brood</li>
+        <li><img class="px" style="--w:32" src="/assets/sprites/elite.png" width="32" height="32" alt="">Elite</li>
+        <li><img class="px" style="--w:64" src="/assets/sprites/queen.png" width="64" height="64" alt="">Queen</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="storm">
+    <div class="wrap split flip">
+      <div>
+        <h2>Storm on the forecast</h2>
+        <p class="lead">Meteor storms hit the outpost on a timer. Build turrets and let them handle it, or take the guns yourself.</p>
+        <p>Four turret lines branch into sixteen builds. A storm that gets through damages the drill and halves your ore until it is repaired.</p>
+        <ul class="fleet" aria-label="Turrets">
+          <li><img class="px" style="--w:24" src="/assets/sprites/gun.png" width="24" height="32" alt="">Gun</li>
+          <li><img class="px" style="--w:24" src="/assets/sprites/rail.png" width="24" height="32" alt="">Rail</li>
+          <li><img class="px" style="--w:24" src="/assets/sprites/seeker.png" width="24" height="32" alt="">Seeker</li>
+          <li><img class="px" style="--w:24" src="/assets/sprites/dome.png" width="24" height="32" alt="">Dome</li>
+        </ul>
+      </div>
+      <div class="phone"><img src="/assets/shots/storm.png" width="540" height="960" loading="lazy" alt="A meteor storm: the drilling rig under a shield dome with turrets on either side"></div>
+    </div>
+  </section>
+
+  <section id="worlds" class="band worlds">
+    <div class="wrap">
+      <h2>Four worlds to drill</h2>
+      <p class="intro">Build an explorer, land it yourself, and start a new outpost. Every outpost you leave behind keeps drilling.</p>
+      <ol class="route">
+        <li><img class="px" src="/assets/sprites/moon.png" width="48" height="48" alt=""><h3>Hollow Moon</h3><span class="ore">Ore x1</span><p>Home. Light gravity, gentle storms.</p></li>
+        <li><img class="px" src="/assets/sprites/cinder.png" width="48" height="48" alt=""><h3>Cinder</h3><span class="ore">Ore x4</span><p>Volcanic world. Rich ore, heavy gravity, harder storms.</p></li>
+        <li><img class="px" src="/assets/sprites/rime.png" width="48" height="48" alt=""><h3>Rime</h3><span class="ore">Ore x16</span><p>Ice world. Weak gravity makes landers floaty.</p></li>
+        <li><img class="px" src="/assets/sprites/tempest.png" width="48" height="48" alt=""><h3>Tempest</h3><span class="ore">Ore x64</span><p>Moon of a storm giant. The richest ore and the worst storms.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="fair">
+    <div class="wrap">
+      <h2>Free to play<br>Fair to play</h2>
+      <div class="promises">
+        <div><h3>Ads only when you ask</h3><p>No banners and nothing that interrupts a run. An ad plays when you tap a button that says so, and you get what the button promised.</p></div>
+        <div><h3>Gems buy time, not power</h3><p>Everything gems pay for can also be earned by playing.</p></div>
+        <div><h3>No account needed</h3><p>Your outpost is saved on your phone. Nothing to sign up for.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 One Light Media LLC</span>
+    <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:hello@hollowmoon.io">hello@hollowmoon.io</a></nav>
+  </div>
+</footer>
+</body>
+</html>
