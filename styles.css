@@ -79,6 +79,10 @@ section { padding: 112px 0; }
 .screen { border: 6px solid var(--ground); outline: 2px solid var(--line); background: var(--deep); }
 .screen img { display: block; width: 100%; height: auto; }
 .sub { margin-top: 72px; }
+/* all sixteen miners: two rows of eight, four across on a phone */
+.roster { display: grid; grid-template-columns: repeat(8, 1fr); gap: 40px 12px; margin: 44px 0 0; padding: 0; list-style: none; }
+.roster li { font: 16px/1 var(--pixel); text-transform: uppercase; color: var(--dim); text-align: center; }
+.roster img { width: 96px; height: auto; margin: 0 auto 12px; }
 /* the First Shift reward: key art, then what you get */
 .first-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; margin-top: 52px; align-items: start; }
 .first-grid p { margin-top: 18px; }
@@ -140,6 +144,9 @@ footer a { color: var(--bone); }
   .kit img:nth-child(n+4) { display: none; }
   .screens { grid-template-columns: 1fr; gap: 20px; margin-top: 36px; }
   .sub { margin-top: 48px; }
+  .roster { grid-template-columns: repeat(4, 1fr); gap: 28px 8px; margin-top: 32px; }
+  .roster img { width: 64px; }
+  .roster li { font-size: 14px; }
   .first-grid { grid-template-columns: 1fr; gap: 36px; margin-top: 36px; }
   .rewards li { grid-template-columns: 64px 1fr; gap: 18px; padding: 18px; }
   .rewards img { width: 64px; }
