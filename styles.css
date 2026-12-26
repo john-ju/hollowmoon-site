@@ -47,7 +47,7 @@ p { margin: 0; color: var(--dim); max-width: 58ch; }
 
 /* ---------- hero */
 .hero { position: relative; min-height: 100dvh; overflow: hidden; display: flex; align-items: center; padding: 96px 0 132px;
-  background: var(--bg) url("/assets/sprites/stars.png") center top / 540px auto repeat; image-rendering: pixelated; }
+  background: var(--bg) url("/assets/sprites/stars.png?v=20261226") center top / 540px auto repeat; image-rendering: pixelated; }
 .hero .wrap { position: relative; z-index: 2; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
 .hero h1 span { display: block; }
 .hero .lead { margin-top: 22px; max-width: 34ch; }
@@ -55,7 +55,7 @@ p { margin: 0; color: var(--dim); max-width: 58ch; }
 .phone { justify-self: end; width: 300px; border: 6px solid var(--ground); outline: 2px solid var(--line); background: var(--deep); }
 .phone img { width: 100%; height: auto; }
 .surface { position: absolute; inset: auto 0 0 0; height: 48px; z-index: 1;
-  background: url("/assets/sprites/ground.png") left bottom / 192px 48px repeat-x; image-rendering: pixelated; }
+  background: url("/assets/sprites/ground.png?v=20261226") left bottom / 192px 48px repeat-x; image-rendering: pixelated; }
 .kit { position: absolute; bottom: 44px; left: max(20px, calc(50% - var(--wrap) / 2)); z-index: 1; display: flex; align-items: flex-end; gap: 18px; }
 .kit img { width: calc(var(--w) * 3px); height: auto; }
 .rock { position: absolute; z-index: 0; top: -80px; width: calc(var(--w) * 3px); height: auto; opacity: .85; }
