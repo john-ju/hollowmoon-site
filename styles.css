@@ -83,6 +83,9 @@ section { padding: 112px 0; }
 .roster { display: grid; grid-template-columns: repeat(8, 1fr); gap: 40px 12px; margin: 44px 0 0; padding: 0; list-style: none; }
 .roster li { font: 16px/1 var(--pixel); text-transform: uppercase; color: var(--dim); text-align: center; }
 .roster img { width: 96px; height: auto; margin: 0 auto 12px; }
+.roster li { color: var(--bone); }
+.tier { display: block; margin-top: 8px; font: 12px/1 var(--pixel); letter-spacing: .04em; color: var(--dim); }
+.t-rare { color: var(--teal); } .t-epic { color: #b79af0; } .t-legendary { color: #ffc84a; }
 /* the First Shift reward: key art, then what you get */
 .first-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; margin-top: 52px; align-items: start; }
 .first-grid p { margin-top: 18px; }
