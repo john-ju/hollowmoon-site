@@ -72,6 +72,14 @@ section { padding: 112px 0; }
 .split.flip { grid-template-columns: 1fr 300px; }
 .split .phone { justify-self: start; }
 .split p { margin-top: 18px; }
+/* the dive plays sideways: two landscape screens under the text */
+.intro-block { max-width: 62ch; }
+.intro-block p { margin-top: 18px; }
+.screens { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 52px; }
+.screen { border: 6px solid var(--ground); outline: 2px solid var(--line); background: var(--deep); }
+.screen img { display: block; width: 100%; height: auto; }
+.sub { margin-top: 72px; }
+.note { margin-top: 14px; max-width: 62ch; }
 .fleet { display: flex; gap: 34px; margin: 38px 0 0; padding: 0; list-style: none; flex-wrap: wrap; }
 .fleet li { font: 16px/1 var(--pixel); text-transform: uppercase; color: var(--dim); text-align: center; }
 .fleet img { width: calc(var(--w) * 3px); height: auto; margin: 0 auto 12px; }
@@ -81,7 +89,7 @@ section { padding: 112px 0; }
 .lineup { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin: 64px 0 0; padding: 0 0 20px; list-style: none;
   border-bottom: 4px solid var(--ground); }
 .lineup li { font: 16px/1 var(--pixel); text-transform: uppercase; color: var(--dim); text-align: center; }
-.lineup img { width: calc(var(--w) * 3px); height: auto; margin: 0 auto 14px; }
+.lineup img { width: calc(var(--w) * 2px); height: auto; margin: 0 auto 14px; }
 
 .route { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin: 64px 0 0; padding: 0; list-style: none; }
 .route img { width: 96px; height: 96px; }
@@ -120,6 +128,8 @@ footer a { color: var(--bone); }
   .phone, .split .phone { justify-self: center; width: min(300px, 78vw); }
   .split.flip .phone { order: -1; }
   .kit img:nth-child(n+4) { display: none; }
+  .screens { grid-template-columns: 1fr; gap: 20px; margin-top: 36px; }
+  .sub { margin-top: 48px; }
   .fleet { gap: 22px; }
   .fleet img { width: calc(var(--w) * 2px); }
   .lineup { flex-wrap: wrap; justify-content: center; gap: 28px 36px; }
